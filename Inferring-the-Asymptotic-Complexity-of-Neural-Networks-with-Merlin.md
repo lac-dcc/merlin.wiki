@@ -195,7 +195,7 @@ of this experiment for one of the counters in `genann_run`.
 13 2 169
 ```
 If we use the same process as before to run Merlin’s interpolation, we would
-get the following cost model, which is correct:
+get the following cost model:
 ```
 At line 276 : hidden hidden_layers
 x: hidden
@@ -203,6 +203,9 @@ y: hidden_layers
 Expected Nesting Depth: 3
 F(x, y) = -1*xx + 1*xxy
 ```
+This cost model correctly reflects the behavior of the innermost counter in the `gennan_run` function. This behavior can be summarized by the figure below:
+
+[[https://github.com/lac-dcc/merlin/blob/main/assets/img/gennan_run.png|alt=gennan_run_cost_model]]
 
 ## From Theory to Practice: issues found when deploying Merlin
 
