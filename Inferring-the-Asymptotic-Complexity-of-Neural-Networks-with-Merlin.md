@@ -24,8 +24,8 @@ Oh, and if you want to know more about Merlin, read its
 [paper](https://homepages.dcc.ufmg.br/~fernando/publications/papers/Merlin.pdf).
 
 In this article, we show how to use Merlin to build polynomials that relate inputs
-and number of operations for a neural network. We shall use
-[this](https://github.com/codeplea/genann) implementation of a neural network.
+and number of operations for a neural network. We shall use the
+[genann](https://github.com/codeplea/genann) implementation of a neural network.
 This software is implemented in ANSI C with no additional dependencies. It allows
 the user to define the number of layers and neurons per layer in the network.
 This flexibility is very useful for our experiment, but we’ll get to that later.
